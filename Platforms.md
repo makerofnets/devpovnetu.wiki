@@ -1,5 +1,9 @@
 Exploring various platforms for online education.
 
+* Features
+* Cost
+* Flexibility
+
 # Moodle Cloud 
 A hosting service for the creators of Moodle, where you can get a fully-hosted Moodle site. It keeps the software up to date and there are various payment options.
 
